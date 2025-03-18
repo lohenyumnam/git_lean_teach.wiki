@@ -16,9 +16,10 @@ Creates a new user account.
   "email": "johndoe@example.com",
   "password": "SecurePass123"
 }
+```
 
 Response (201 Created):
-
+```json
 {
   "userId": "12345",
   "name": "John Doe",
